@@ -204,8 +204,8 @@
 
                 <ImageButton
                     android:id="@+id/platform_youtube"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="YouTube"
@@ -214,8 +214,8 @@
                     android:src="@drawable/platform_youtube" />
                 <ImageButton
                     android:id="@+id/platform_tiktok"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="TikTok"
@@ -224,8 +224,8 @@
                     android:src="@drawable/platform_tiktok" />
                 <ImageButton
                     android:id="@+id/platform_facebook"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="Facebook"
@@ -234,8 +234,8 @@
                     android:src="@drawable/platform_facebook" />
                 <ImageButton
                     android:id="@+id/platform_instagram"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="Instagram"
@@ -244,8 +244,8 @@
                     android:src="@drawable/platform_instagram" />
                 <ImageButton
                     android:id="@+id/platform_x"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="X"
@@ -254,8 +254,8 @@
                     android:src="@drawable/platform_x" />
                 <ImageButton
                     android:id="@+id/platform_snapchat"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="Snapchat"
@@ -264,8 +264,8 @@
                     android:src="@drawable/platform_snapchat" />
                 <ImageButton
                     android:id="@+id/platform_twitch"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="Twitch"
@@ -274,8 +274,8 @@
                     android:src="@drawable/platform_twitch" />
                 <ImageButton
                     android:id="@+id/platform_reddit"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="Reddit"
@@ -284,8 +284,8 @@
                     android:src="@drawable/platform_reddit" />
                 <ImageButton
                     android:id="@+id/platform_vimeo"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="Vimeo"
@@ -294,8 +294,8 @@
                     android:src="@drawable/platform_vimeo" />
                 <ImageButton
                     android:id="@+id/platform_dailymotion"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="Dailymotion"
@@ -304,8 +304,8 @@
                     android:src="@drawable/platform_dailymotion" />
                 <ImageButton
                     android:id="@+id/platform_soundcloud"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="SoundCloud"
@@ -314,8 +314,8 @@
                     android:src="@drawable/platform_soundcloud" />
                 <ImageButton
                     android:id="@+id/platform_mediafire"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
                     android:layout_marginHorizontal="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="MediaFire"
@@ -325,6 +325,11 @@
             </LinearLayout>
         </HorizontalScrollView>
 
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingHorizontal="12dp" android:paddingVertical="6dp">
+            <com.google.android.material.button.MaterialButton android:id="@+id/snap_music" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginHorizontal="4dp" android:text="Music" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/snap_mp3" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginHorizontal="4dp" android:text="MP3" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/snap_quality" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginHorizontal="4dp" android:text="Quality" />
+        </LinearLayout>
         <HorizontalScrollView
             android:id="@+id/playlist_selection_chips_scrollview"
             android:layout_width="wrap_content"

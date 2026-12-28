@@ -200,6 +200,9 @@ class HomeFragment : Fragment(), HomeAdapter.OnItemClickListener, SearchSuggesti
         searchStatus!!.setOnStopListener { resultViewModel.stopProcessing() }
 
         // KHUFASH platform shortcuts: open platform in internal browser (login/cookies flow)
+        view.findViewById<android.view.View>(R.id.snap_music)?.setOnClickListener { runCatching { val i=Intent(requireContext(), WebViewActivity::class.java); i.putExtra("url","https://soundcloud.com"); startActivity(i) } }
+        view.findViewById<android.view.View>(R.id.snap_mp3)?.setOnClickListener { runCatching { val i=Intent(requireContext(), WebViewActivity::class.java); i.putExtra("url","https://music.youtube.com"); startActivity(i) } }
+        view.findViewById<android.view.View>(R.id.snap_quality)?.setOnClickListener { android.widget.Toast.makeText(requireContext(), "Paste a link, then choose quality", android.widget.Toast.LENGTH_SHORT).show() }
         view.findViewById<android.view.View>(R.id.platform_youtube)?.setOnClickListener {
             runCatching {
                 val i = Intent(requireContext(), WebViewActivity::class.java)
