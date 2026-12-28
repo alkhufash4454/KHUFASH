@@ -117,7 +117,7 @@ class GalleryDlUtil(private val context: Context) {
     }
 
     private fun addNetworkOptions(request: YTDLRequest) {
-        if (prefs.getBoolean("use_cookies", true)) {
+        if (prefs.getBoolean("use_cookies", false)) {
             FileUtil.getCookieFile(context) { request.addOption("--cookies", it) }
             if (prefs.getBoolean("use_header", false)) {
                 prefs.getString("useragent_header", "")?.takeIf { it.isNotBlank() }?.let { request.addOption("--user-agent", it) }

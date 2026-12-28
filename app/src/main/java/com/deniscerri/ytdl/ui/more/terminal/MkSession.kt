@@ -139,7 +139,7 @@ object MkSession {
                     ytdlpExtraArgs.append(" --js-runtimes \"quickjs:${runtimeManager.quickJsLocation.executable.absolutePath}\"")
                 }
 
-                if (preferences.getBoolean("use_cookies", true)){
+                if (preferences.getBoolean("use_cookies", false)){
                     FileUtil.getCookieFile(context){
                         ytdlpExtraArgs.append(" --cookies \"${it}\"")
                     }
@@ -155,7 +155,7 @@ object MkSession {
 
             if (pythonBin.exists()) {
                 val galleryDlExtraArgs = StringBuilder()
-                if (preferences.getBoolean("use_cookies", true)){
+                if (preferences.getBoolean("use_cookies", false)){
                     FileUtil.getCookieFile(context){
                         galleryDlExtraArgs.append(" --cookies \"${it}\"")
                     }

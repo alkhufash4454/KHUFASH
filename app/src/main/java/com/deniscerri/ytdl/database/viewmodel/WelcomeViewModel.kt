@@ -16,6 +16,6 @@ class WelcomeViewModel : ViewModel() {
     var backgroundUpdateTypes = UpdateCheckWorker.DEFAULT_TYPES.toMutableSet()
 
     // matches what the yt-dlp update settings store: the value is a channel name or a repo, the label its title
-    var ytdlpSource = "stable"
+    var ytdlpSource = "nightly"
     var ytdlpSourceLabel = ""
 }

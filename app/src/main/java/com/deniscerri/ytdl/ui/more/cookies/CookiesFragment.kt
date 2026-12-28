@@ -113,7 +113,7 @@ class CookiesFragment : Fragment(), CookieAdapter.OnItemClickListener {
             preferences.edit().putBoolean("use_cookies", useCookies.isChecked).apply()
         }
 
-        val useCookiesPref = preferences.getBoolean("use_cookies", true)
+        val useCookiesPref = preferences.getBoolean("use_cookies", false)
         useCookies.isChecked = useCookiesPref
         useCookies.jumpDrawablesToCurrentState()
         newCookie.isEnabled = useCookiesPref

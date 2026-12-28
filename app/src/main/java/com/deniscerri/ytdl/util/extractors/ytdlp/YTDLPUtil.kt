@@ -94,7 +94,7 @@ class YTDLPUtil(private val context: Context, private val commandTemplateDao: Co
             addOption("-4")
         }
 
-        if (sharedPreferences.getBoolean("use_cookies", true)){
+        if (sharedPreferences.getBoolean("use_cookies", false)){
             FileUtil.getCookieFile(context){
                 addOption("--cookies", it)
             }
@@ -1014,7 +1014,7 @@ class YTDLPUtil(private val context: Context, private val commandTemplateDao: Co
             //extractorArgs.add("player_client=default,-web,-web-safari,-android,-ios,-tv")
         }
 
-        if (poTokens.isNotEmpty() && sharedPreferences.getBoolean("use_cookies", true)) {
+        if (poTokens.isNotEmpty() && sharedPreferences.getBoolean("use_cookies", false)) {
             extractorArgs.add("po_token=${poTokens.joinToString(",")}")
         }
 
@@ -1200,7 +1200,7 @@ class YTDLPUtil(private val context: Context, private val commandTemplateDao: Co
         if (sharedPreferences.getBoolean("force_ipv4", false)){
             request.addOption("-4")
         }
-        if (sharedPreferences.getBoolean("use_cookies", true)){
+        if (sharedPreferences.getBoolean("use_cookies", false)){
             FileUtil.getCookieFile(context){
                 request.addOption("--cookies", it)
             }
