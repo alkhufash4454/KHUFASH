@@ -1,0 +1,91 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <Preference
+        app:icon="@drawable/baseline_color_lens_24"
+        app:key="appearance"
+        app:title="@string/general" />
+    <Preference
+        app:icon="@drawable/baseline_folder_24"
+        app:key="folders"
+        app:title="@string/directories" />
+    <Preference
+        app:icon="@drawable/baseline_downloading_24"
+        app:key="downloading"
+        app:title="@string/downloads" />
+    <Preference
+        app:icon="@drawable/baseline_settings_input_component_24"
+        app:key="processing"
+        app:title="@string/processing" />
+    <Preference
+        app:icon="@drawable/ic_update"
+        app:key="updating"
+        app:title="@string/updating" />
+    <Preference
+        app:icon="@drawable/ic_image"
+        app:key="gallery"
+        android:summary="@string/gallery_settings_summary"
+        app:title="@string/gallery" />
+    <Preference
+        app:icon="@drawable/baseline_settings_suggest_24"
+        app:key="advanced"
+        app:title="@string/advanced" />
+
+    <PreferenceCategory android:title="@string/backup_restore">
+        <Preference
+            app:icon="@drawable/baseline_save_24"
+            app:key="backup"
+            app:title="@string/backup" />
+        <Preference
+            app:icon="@drawable/ic_restore"
+            app:key="restore"
+            app:title="@string/restore" />
+        <SwitchPreferenceCompat
+            app:icon="@drawable/ic_history"
+            app:defaultValue="false"
+            app:key="automatic_backup"
+            android:summary="@string/automatic_backup_summary"
+            app:title="@string/automatic_backup" />
+        <Preference
+            app:icon="@drawable/baseline_folder_24"
+            android:summary=""
+            app:key="backup_path"
+            app:title="@string/backup_path" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/about">
+        <Preference
+            app:icon="@drawable/baseline_exit_to_app_24"
+            app:key="package_name"
+            app:title="@string/package_name" />
+        <Preference
+            app:icon="@drawable/baseline_security_24"
+            app:key="security"
+            app:summary="🔐 KHUFASH - Privacy Policy"
+            app:title="@string/security">
+            <intent
+                android:action="android.intent.action.VIEW"
+                android:data="https://github.com/alkhufash4454/KHUFASH/blob/main/SECURITY.md" />
+        </Preference>
+        <Preference
+            app:icon="@drawable/ic_license"
+            app:key="license"
+            app:summary="GNU General Public License v3.0"
+            app:title="@string/license">
+            <intent
+                android:action="android.intent.action.VIEW"
+                android:data="https://github.com/alkhufash4454/KHUFASH/blob/main/LICENSE" />
+        </Preference>
+        <Preference
+            app:icon="@drawable/ic_code"
+            app:key="rreth"
+            app:summary="https://github.com/alkhufash4454/KHUFASH"
+            app:allowDividerBelow="true"
+            app:title="@string/source_code">
+            <intent
+                android:action="android.intent.action.VIEW"
+                android:data="https://github.com/alkhufash4454/KHUFASH" />
+        </Preference>
+    </PreferenceCategory>
+
+</PreferenceScreen>
