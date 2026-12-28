@@ -1165,7 +1165,7 @@ class YTDLPUtil(private val context: Context, private val commandTemplateDao: Co
             }
         }
 
-        val aria2 = sharedPreferences.getBoolean("aria2", true)
+        val aria2 = sharedPreferences.getBoolean("aria2", false)
         if (aria2) {
             ytDlRequest.addOption("--downloader", "libaria2c.so")
             //request.addOption("--external-downloader-args", "aria2c:\"--summary-interval=1\"")
@@ -1173,11 +1173,11 @@ class YTDLPUtil(private val context: Context, private val commandTemplateDao: Co
             //request.addOption("--external-downloader-args", "aria2c:\"--check-certificate=false\"")
         }
 
-        val concurrentFragments = sharedPreferences.getInt("concurrent_fragments", 8)
+        val concurrentFragments = sharedPreferences.getInt("concurrent_fragments", 1)
         if (concurrentFragments > 1) request.addOption("-N", concurrentFragments)
 
-        val retries = sharedPreferences.getString("retries", "10")!!
-        val fragmentRetries = sharedPreferences.getString("fragment_retries", "10")!!
+        val retries = sharedPreferences.getString("retries", "")!!
+        val fragmentRetries = sharedPreferences.getString("fragment_retries", "")!!
 
         if(retries.isNotEmpty()) request.addOption("--retries", retries)
         if(fragmentRetries.isNotEmpty()) request.addOption("--fragment-retries", fragmentRetries)
@@ -1185,13 +1185,13 @@ class YTDLPUtil(private val context: Context, private val commandTemplateDao: Co
         val limitRate = sharedPreferences.getString("limit_rate", "")!!
         if (limitRate.isNotBlank()) request.addOption("-r", limitRate)
 
-        val bufferSize = sharedPreferences.getString("buffer_size", "1M")!!
+        val bufferSize = sharedPreferences.getString("buffer_size", "")!!
         if (bufferSize.isNotBlank()){
             request.addOption("--buffer-size", bufferSize)
             request.addOption("--no-resize-buffer")
         }
 
-        val socketTimeout = sharedPreferences.getString("socket_timeout", "15")!!
+        val socketTimeout = sharedPreferences.getString("socket_timeout", "")!!
         if (socketTimeout.isNotBlank()) {
             request.addOption("--socket-timeout", socketTimeout)
         }
