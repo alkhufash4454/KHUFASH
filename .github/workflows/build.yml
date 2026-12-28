@@ -1,0 +1,28 @@
+name: Build KHUFASH
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Restore binary assets
+        run: |
+          find assets-b64 -name '*.b64' | while read f; do
+            out="${f#assets-b64/}"; out="${out%.b64}"
+            mkdir -p "$(dirname "$out")"
+            base64 -d "$f" > "$out"
+          done
+          chmod +x gradlew
+      - name: Build release APKs
+        run: ./gradlew assembleGithubRelease --max-workers=2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KHUFASH-apks
+          path: app/build/outputs/apk/github/release/*.apk
