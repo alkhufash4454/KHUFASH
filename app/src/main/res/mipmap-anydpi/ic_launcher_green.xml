@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ic_launcher_background"/>
+    <item android:drawable="@drawable/khufash_logo"
+        android:left="12%" android:top="12%" android:right="12%" android:bottom="12%"/>
+</layer-list>
